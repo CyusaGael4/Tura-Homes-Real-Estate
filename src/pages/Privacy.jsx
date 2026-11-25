@@ -6,7 +6,7 @@ const sections = [
   {
     title: 'Who we are',
     body: [
-      'TuraHomes Real Estate ("TuraHomes", "we", "us") is a real estate agency operating from KG 7 Ave, Kacyiru, Kigali, Rwanda. We help clients buy, sell, rent, manage and invest in property across Kigali and the wider country.',
+      'Tura Homes Real Estate ("Tura Homes", "we", "us") is a real estate agency operating from KG 7 Ave, Kacyiru, Kigali, Rwanda. We help clients buy, sell, rent, manage and invest in property across Kigali and the wider country.',
       'This policy explains what personal information we collect through this website and our advisory service, why we collect it, and the choices you have.',
     ],
   },
@@ -80,7 +80,7 @@ export default function Privacy() {
   usePageMeta({
     title: 'Privacy Policy',
     description:
-      'How TuraHomes Real Estate collects, uses, shares and protects your personal information when you enquire about property in Kigali.',
+      'How Tura Homes Real Estate collects, uses, shares and protects your personal information when you enquire about property in Kigali.',
     path: '/privacy',
   })
 

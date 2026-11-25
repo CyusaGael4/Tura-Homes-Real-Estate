@@ -27,12 +27,7 @@ export default function Footer() {
     <footer className="mt-16 bg-navy-900 text-white">
       <div className="container-x grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <img
-            src="/images/logo.png"
-            alt="TuraHomes Real Estate"
-            className="h-12 w-auto brightness-0 invert"
-          />
-          <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/70">
+          <img src="/images/logo.png" alt="Tura Homes Real Estate" className="h-12 w-auto brightness-0 invert" /><p className="mt-5 max-w-xs text-sm leading-relaxed text-white/70">
             Transparent real estate across Rwanda, helping families, professionals and investors
             anchor down roots in pristine neighbourhoods.
           </p>
@@ -82,7 +77,7 @@ export default function Footer() {
         className="border-t border-white/10"
       >
         <div className="container-x flex flex-col items-center justify-between gap-3 py-6 text-xs text-white/55 sm:flex-row">
-          <p>© {new Date().getFullYear()} TuraHomes Real Estate. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Tura Homes Real Estate. All rights reserved.</p>
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
             <Link to="/privacy" className="transition-colors hover:text-white">
               Privacy Policy
@@ -90,7 +85,6 @@ export default function Footer() {
             <Link to="/terms" className="transition-colors hover:text-white">
               Terms of Service
             </Link>
-            <span>Rwanda · The Land of a Thousand Hills</span>
           </div>
         </div>
       </motion.div>

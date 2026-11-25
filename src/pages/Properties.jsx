@@ -24,7 +24,7 @@ export default function Properties() {
   usePageMeta({
     title: 'Properties',
     description:
-      'Search every live TuraHomes listing across Kigali. Filter verified houses, apartments, villas, commercial spaces and land by category, type and neighbourhood.',
+      'Search every live Tura Homes listing across Kigali. Filter verified houses, apartments, villas, commercial spaces and land by category, type and neighbourhood.',
     path: '/properties',
   })
 

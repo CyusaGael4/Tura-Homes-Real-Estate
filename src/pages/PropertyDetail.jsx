@@ -107,7 +107,7 @@ export default function PropertyDetail({ property, isLoading = false }) {
                 See {property.title} in person
               </h2>
               <p className="mt-4 max-w-2xl text-[15.5px] leading-relaxed text-body">
-                Tell us your preferred day and time. A TuraHomes advisor will confirm availability,
+                Tell us your preferred day and time. A Tura Homes advisor will confirm availability,
                 answer your questions and guide you through the viewing.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">

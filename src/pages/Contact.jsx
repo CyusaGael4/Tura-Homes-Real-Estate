@@ -20,7 +20,7 @@ export default function Contact() {
   usePageMeta({
     title: 'Contact Us',
     description:
-      'Talk to a TuraHomes advisor about buying, selling, renting or managing property in Kigali. Call, email or book a viewing at our Kacyiru office.',
+      'Talk to a Tura Homes advisor about buying, selling, renting or managing property in Kigali. Call, email or book a viewing at our Kacyiru office.',
     path: '/contact',
   })
 
@@ -32,7 +32,7 @@ export default function Contact() {
     event.preventDefault()
     const subject = selectedProperty
       ? `Viewing enquiry: ${selectedProperty}`
-      : `TuraHomes enquiry: ${enquiry}`
+      : `Tura Homes enquiry: ${enquiry}`
     const body = [
       `Name: ${name}`,
       `Email: ${email}`,
@@ -52,7 +52,7 @@ export default function Contact() {
       <section className="border-b border-mist-200 bg-mist-50">
         <div className="container-x py-14 text-center lg:py-20">
           <Reveal>
-            <p className="label-caps">Contact TuraHomes</p>
+            <p className="label-caps">Contact Tura Homes</p>
             <h1 className="mx-auto mt-4 max-w-3xl font-display text-[40px] font-semibold leading-tight sm:text-[52px] text-balance">
               Let’s talk about your next move
             </h1>

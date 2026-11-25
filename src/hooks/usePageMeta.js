@@ -1,9 +1,9 @@
 import { useEffect } from 'react'
 
-export const SITE_NAME = 'TuraHomes Real Estate'
+export const SITE_NAME = 'Tura Homes'
 export const SITE_URL = 'https://turahomesrealestate.vercel.app'
 export const SITE_DESCRIPTION =
-  'TuraHomes Real Estate | buy, sell, rent and invest across Kigali, the Land of a Thousand Hills.'
+  'Tura Homes | buy, sell, rent and invest across Kigali, the Land of a Thousand Hills.'
 const DEFAULT_OG_IMAGE = `${SITE_URL}/images/hero-kigali-apartments.jpg`
 
 const setMeta = (attribute, key, content) => {
@@ -34,7 +34,7 @@ const setCanonical = (href) => {
 export default function usePageMeta({ title, description = SITE_DESCRIPTION, path = '/', image } = {}) {
   useEffect(() => {
     const fullTitle = title
-      ? `${SITE_NAME} | ${title}`
+      ? `${title} | ${SITE_NAME}`
       : `${SITE_NAME} | Houses, Apartments & Plots in Kigali`
     const url = `${SITE_URL}${path}`
 

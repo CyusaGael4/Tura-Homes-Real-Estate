@@ -6,13 +6,13 @@ const sections = [
   {
     title: 'Agreement to these terms',
     body: [
-      'These Terms of Service govern your use of the TuraHomes Real Estate website and the advisory services we provide. By browsing this site, submitting an enquiry or instructing us, you agree to these terms. If you do not agree, please do not use the site or our services.',
+      'These Terms of Service govern your use of the Tura Homes Real Estate website and the advisory services we provide. By browsing this site, submitting an enquiry or instructing us, you agree to these terms. If you do not agree, please do not use the site or our services.',
     ],
   },
   {
-    title: 'About TuraHomes',
+    title: 'About Tura Homes',
     body: [
-      'TuraHomes Real Estate is a real estate agency based at KG 7 Ave, Kacyiru, Kigali, Rwanda. We act as an agent for buyers, sellers, landlords and tenants, and we provide property management, investment advisory and legal coordination support.',
+      'Tura Homes Real Estate is a real estate agency based at KG 7 Ave, Kacyiru, Kigali, Rwanda. We act as an agent for buyers, sellers, landlords and tenants, and we provide property management, investment advisory and legal coordination support.',
       'Unless we confirm otherwise in writing, we represent the party who has instructed us and we are not the owner of the properties listed on this site.',
     ],
   },
@@ -48,7 +48,7 @@ const sections = [
   {
     title: 'Intellectual property',
     body: [
-      'The TuraHomes name, logo, photography, listing descriptions and site design are owned by us or licensed to us. You may share links to our listings, but you may not reproduce our photographs or descriptions for commercial use without written permission.',
+      'The Tura Homes name, logo, photography, listing descriptions and site design are owned by us or licensed to us. You may share links to our listings, but you may not reproduce our photographs or descriptions for commercial use without written permission.',
     ],
   },
   {
@@ -82,7 +82,7 @@ export default function Terms() {
   usePageMeta({
     title: 'Terms of Service',
     description:
-      'The terms that apply when you use the TuraHomes Real Estate website, enquire about a listing, or instruct us to handle a property transaction in Kigali.',
+      'The terms that apply when you use the Tura Homes Real Estate website, enquire about a listing, or instruct us to handle a property transaction in Kigali.',
     path: '/terms',
   })
 
@@ -96,7 +96,7 @@ export default function Terms() {
               Terms of Service
             </h1>
             <p className="mt-5 max-w-2xl text-[16px] leading-relaxed text-body break-words">
-              The ground rules for using our website and working with the TuraHomes team.
+              The ground rules for using our website and working with the Tura Homes team.
             </p>
             <p className="mt-6 text-xs font-semibold uppercase tracking-[0.18em] text-body-light">
               Last updated 4 November 2026

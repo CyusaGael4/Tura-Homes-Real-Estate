@@ -111,7 +111,7 @@ export default function Home() {
             {/* Sub-text positioned below the FilterHub at the bottom of the banner */}
             <Reveal delay={0.5}>
               <p className="mt-8 max-w-2xl text-[16px] md:text-[18px] font-medium text-white/95 drop-shadow-sm text-balance">
-                Buy, sell, rent, and invest across Kigali with TuraHomes Real Estate.
+                Buy, sell, rent, and invest across Kigali with Tura Homes Real Estate.
               </p>
             </Reveal>
           </div>
@@ -186,7 +186,7 @@ export default function Home() {
           <Reveal className="rounded-3xl border border-mist-200 bg-mist-50 p-8 text-center sm:p-12">
             <p className="label-caps">Get in touch</p>
             <h2 className="mt-3 font-display text-[28px] font-semibold leading-tight sm:text-[34px] text-balance">
-              Have questions? Talk to a TuraHomes advisor
+              Have questions? Talk to a Tura Homes advisor
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-body break-words text-balance">
               Whether you are buying, selling, renting or investing, our team is ready to help you

@@ -38,7 +38,7 @@ export default function Services() {
   usePageMeta({
     title: 'Our Services',
     description:
-      'TuraHomes services for Kigali property owners and investors: property management, investment advisory and legal consultation, from tenant sourcing to notarised transfer.',
+      'Tura Homes services for Kigali property owners and investors: property management, investment advisory and legal consultation, from tenant sourcing to notarised transfer.',
     path: '/services',
   })
 
@@ -52,7 +52,7 @@ export default function Services() {
               Everything a property journey needs, under one roof
             </h1>
             <p className="mx-auto mt-5 max-w-2xl text-[16.5px] leading-relaxed text-body">
-              From management to legal closure, TuraHomes pairs local expertise with
+              From management to legal closure, Tura Homes pairs local expertise with
               institutional-grade process so every transaction feels effortless and safe.
             </p>
           </Reveal>
@@ -70,7 +70,7 @@ export default function Services() {
               <figure className="relative overflow-hidden">
                 <img
                   src={service.image}
-                  alt={`${service.title} by TuraHomes`}
+                  alt={`${service.title} by Tura Homes`}
                   loading="lazy"
                   className="h-[240px] w-full object-cover transition-transform duration-700 hover:scale-105 sm:h-[300px]"
                 />

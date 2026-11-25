@@ -81,7 +81,7 @@ function NotFound() {
   usePageMeta({
     title: 'Page Not Found',
     description:
-      'The page or listing you were looking for may have been sold, rented or moved. Browse the live TuraHomes portfolio in Kigali instead.',
+      'The page or listing you were looking for may have been sold, rented or moved. Browse the live Tura Homes portfolio in Kigali instead.',
     path: '/404',
   })
 

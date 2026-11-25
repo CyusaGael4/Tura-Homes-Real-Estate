@@ -12,15 +12,7 @@ const LINKS = [
 
 function Logo() {
   return (
-    <Link to="/" className="group flex items-center" aria-label="TuraHomes home">
-      <motion.span whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }} className="block">
-        <img
-          src="/images/logo.png"
-          alt="TuraHomes Real Estate"
-          className="h-12 w-auto sm:h-[62px]"
-        />
-      </motion.span>
-    </Link>
+    <Link to="/" className="group flex items-center" aria-label="Tura Homes home"><motion.span whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }} className="block"><img src="/images/logo.png" alt="Tura Homes Real Estate" className="h-12 w-auto sm:h-[62px]" /></motion.span></Link>
   )
 }
 
