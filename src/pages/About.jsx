@@ -43,17 +43,17 @@ export default function About() {
   return (
     <PageTransition>
       {/* Brand story */}
-      <section className="container-x grid items-center gap-12 py-12 lg:grid-cols-2 lg:py-16">
+      <section className="container-x grid items-center gap-6 py-6 lg:grid-cols-2 lg:gap-10 lg:py-8">
         <div>
           <Reveal>
             <p className="label-caps">About Tura Homes</p>
-            <h1 className="mt-4 font-display text-[38px] font-semibold leading-[1.1] sm:text-[50px]">
+            <h1 className="mt-3 font-display text-[30px] font-semibold leading-[1.08] sm:text-[40px] lg:text-[44px]">
               A Kigali real estate brand built on transparency
             </h1>
           </Reveal>
 
           <Reveal delay={0.12}>
-            <p className="mt-6 text-[16.5px] leading-relaxed text-body">
+            <p className="mt-4 text-[15px] leading-relaxed text-body">
               Tura Homes Real Estate was founded in Kigali with one conviction: buying, selling and
               renting property should be a documented, predictable and dignified experience. We pair
               deep local knowledge of Rwanda's hills and neighbourhoods with modern, data-driven
@@ -62,20 +62,19 @@ export default function About() {
           </Reveal>
 
           <Reveal delay={0.2}>
-            <p className="mt-4 text-[16.5px] leading-relaxed text-body">
-              Today our team covers more than fifteen Kigali neighbourhoods, from Nyarutarama and
+            <p className="mt-3 text-[15px] leading-relaxed text-body">
+              Today we cover more than fifteen Kigali neighbourhoods, from Nyarutarama and
               Kimihurura to Gisozi, Rusororo and the airport corridor, and we are expanding across
-              Rwanda, one verified listing at a time. Our proudest work is helping families anchor
-              down roots in pristine neighbourhoods they can call home for decades.
+              Rwanda, one verified listing at a time — helping families put down roots for decades.
             </p>
           </Reveal>
 
           <Reveal delay={0.28}>
-            <div className="mt-9 flex flex-wrap items-center gap-4">
+            <div className="mt-6 flex flex-wrap items-center gap-3">
               <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}>
                 <Link
                   to="/properties"
-                  className="inline-flex items-center gap-2 rounded-full border border-navy-900 bg-navy-900 px-7 py-3.5 text-[14.5px] font-semibold text-white transition-colors hover:bg-white hover:text-navy-900"
+                  className="inline-flex items-center gap-2 rounded-full border border-navy-900 bg-navy-900 px-6 py-3 text-[14px] font-semibold text-white transition-colors hover:bg-white hover:text-navy-900"
                 >
                   Browse our portfolio <ArrowRight size={17} />
                 </Link>
@@ -83,7 +82,7 @@ export default function About() {
               <motion.div whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}>
                 <Link
                   to="/services"
-                  className="inline-flex items-center gap-2 rounded-full border-2 border-navy-900 bg-white px-7 py-3.5 text-[14.5px] font-semibold text-navy-900 transition-colors hover:bg-navy-900 hover:text-white"
+                  className="inline-flex items-center gap-2 rounded-full border-2 border-navy-900 bg-white px-6 py-3 text-[14px] font-semibold text-navy-900 transition-colors hover:bg-navy-900 hover:text-white"
                 >
                   Work with us
                 </Link>
@@ -98,12 +97,12 @@ export default function About() {
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="relative"
         >
-          <div className={`overflow-hidden ${loading ? 'h-[320px] sm:h-[420px] bg-mist-100 animate-pulse' : 'border border-mist-200 card-shadow-lg'}`}>
+          <div className={`overflow-hidden h-[200px] sm:h-[300px] lg:h-[340px] ${loading ? 'bg-mist-100 animate-pulse' : 'border border-mist-200 card-shadow-lg'}`}>
             {loading ? null : (
               <img
                 src="/images/hero-kigali-apartments.jpg"
                 alt="Tura Homes about us image"
-                className="h-full w-full object-cover sm:h-[420px]"
+                className="h-full w-full object-cover"
               />
             )}
           </div>

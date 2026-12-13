@@ -1,17 +1,13 @@
-import { motion, useInView } from 'framer-motion'
-import { useRef } from 'react'
+import { motion } from 'framer-motion'
 
 /** Elegant fade-in + rise reveal for text blocks and sections. */
 export function Reveal({ children, delay = 0, y = 26, className = '', once = true }) {
-  const ref = useRef(null)
-  const inView = useInView(ref, { once, margin: '-80px' })
-
   return (
     <motion.div
-      ref={ref}
       className={className}
       initial={{ opacity: 0, y }}
-      animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once, margin: '-80px' }}
       transition={{ duration: 0.7, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}

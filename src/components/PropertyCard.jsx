@@ -54,9 +54,9 @@ const PropertyCard = forwardRef(function PropertyCard({ property, index = 0, loa
 
       initial={{ opacity: 0, y: 26 }}
 
-      animate={{ opacity: loading ? { opacity: 0 } : { opacity: 1 } }}
+      whileInView={{ opacity: 1, y: 0 }}
 
-      exit={{ opacity: loading ? { opacity: 0 } : { opacity: 0 } }}
+      exit={{ opacity: 0 }}
 
       transition={{ duration: loading ? 0 : 0.5, delay: Math.min(index * 0.06, 0.4), ease: [0.22, 1, 0.36, 1] }}
 
