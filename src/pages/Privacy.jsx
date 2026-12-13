@@ -80,7 +80,7 @@ export default function Privacy() {
   usePageMeta({
     title: 'Privacy Policy',
     description:
-      'How Tura Homes Real Estate collects, uses, shares and protects your personal information when you enquire about property in Kigali.',
+      'Read the Tura Homes privacy policy to learn how we collect, use, share and protect information from property enquiries.',
     path: '/privacy',
   })
 

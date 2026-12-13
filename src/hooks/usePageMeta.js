@@ -3,8 +3,8 @@ import { useEffect } from 'react'
 export const SITE_NAME = 'Tura Homes'
 export const SITE_URL = 'https://turahomesrealestate.vercel.app'
 export const SITE_DESCRIPTION =
-  'Tura Homes | buy, sell, rent and invest across Kigali, the Land of a Thousand Hills.'
-const DEFAULT_OG_IMAGE = `${SITE_URL}/images/hero-kigali-apartments.jpg`
+  'Find verified homes, apartments, villas and land to buy, rent or invest in across Kigali with Tura Homes.'
+const DEFAULT_OG_IMAGE = `${SITE_URL}/images/tura-homes-og.png`
 
 const setMeta = (attribute, key, content) => {
   if (!content) return
@@ -34,8 +34,10 @@ const setCanonical = (href) => {
 export default function usePageMeta({ title, description = SITE_DESCRIPTION, path = '/', image } = {}) {
   useEffect(() => {
     const fullTitle = title
-      ? `${title} | ${SITE_NAME}`
-      : `${SITE_NAME} | Houses, Apartments & Plots in Kigali`
+      ? title.includes(SITE_NAME)
+        ? title
+        : `${title} | ${SITE_NAME}`
+      : `${SITE_NAME} Real Estate | Kigali Property`
     const url = `${SITE_URL}${path}`
 
     document.title = fullTitle

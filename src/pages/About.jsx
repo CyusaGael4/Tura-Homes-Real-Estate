@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
-import { Link, useMemo } from 'react';
+import { useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight, Users } from 'lucide-react';
 import CountUp from '../components/CountUp';
 import { PageTransition, Reveal, Stagger, StaggerItem } from '../components/motion';
@@ -33,9 +34,9 @@ export default function About() {
   const aboutPhoto = useMemo(() => properties[7] ?? null, [properties]);
 
   usePageMeta({
-    title: 'About Us',
+    title: 'About Tura Homes in Kigali',
     description:
-      'Tura Homes Real Estate is a Kigali property brand built on transparency: verified listings, honest pricing and documented transactions across 15 neighbourhoods since 2018.',
+      'Learn how Tura Homes helps buyers, sellers, renters and investors navigate Kigali real estate with verified listings and clear guidance.',
     path: '/about',
   });
 

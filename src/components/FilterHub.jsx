@@ -1,18 +1,29 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
 import { Search } from 'lucide-react'
 import CustomSelect from './CustomSelect'
 import { PROPERTY_CATEGORIES, PROPERTY_TYPES } from '../lib/properties'
 
-export default function FilterHub({ initial = {}, compact = false }) {
+export default function FilterHub({ initial = {}, compact = false, onSubmit }) {
   const navigate = useNavigate()
   const [category, setCategory] = useState(initial.category || '')
   const [type, setType] = useState(initial.type || '')
   const [location, setLocation] = useState(initial.location || '')
 
+  useEffect(() => {
+    setCategory(initial.category || '')
+    setType(initial.type || '')
+    setLocation(initial.location || '')
+  }, [initial.category, initial.type, initial.location])
+
   const submit = (event) => {
     event?.preventDefault?.()
+    if (onSubmit) {
+      onSubmit({ category, type, location: location.trim() })
+      return
+    }
+
     const params = new URLSearchParams()
     if (category) params.set('category', category)
     if (type) params.set('type', type)

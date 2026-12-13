@@ -18,9 +18,9 @@ export default function Contact() {
   const [sent, setSent] = useState(false)
 
   usePageMeta({
-    title: 'Contact Us',
+    title: 'Contact Tura Homes Property Advisors',
     description:
-      'Talk to a Tura Homes advisor about buying, selling, renting or managing property in Kigali. Call, email or book a viewing at our Kacyiru office.',
+      'Contact Tura Homes about buying, selling, renting or managing property in Kigali. Speak with an advisor or book a viewing.',
     path: '/contact',
   })
 

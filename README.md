@@ -1,7 +1,7 @@
-# TuraHomes Real Estate
+# Tura Homes Real Estate
 
 A responsive, multi-page real estate website for exploring property listings in Kigali, Rwanda.
-Visitors can browse and filter sample homes, view property details, learn about TuraHomes'
+Visitors can browse and filter sample homes, view property details, learn about Tura Homes'
 services, and prepare an enquiry using their email app.
 
 The site is built with React and Vite. Property listings are currently local demonstration data;

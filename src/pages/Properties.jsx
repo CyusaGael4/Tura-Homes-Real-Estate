@@ -1,13 +1,12 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Link, useSearchParams } from 'react-router-dom'
 import { SearchX } from 'lucide-react'
-import CustomSelect from '../components/CustomSelect'
+import FilterHub from '../components/FilterHub'
 import PropertyCard from '../components/PropertyCard'
 import { PageTransition, Reveal } from '../components/motion'
 import { filterProperties, useProperties } from '../context/PropertiesContext'
 import usePageMeta from '../hooks/usePageMeta'
-import { PROPERTY_CATEGORIES, PROPERTY_TYPES } from '../lib/properties'
 
 export default function Properties() {
   const [searchParams, setSearchParams] = useSearchParams()
@@ -17,27 +16,18 @@ export default function Properties() {
   const type = searchParams.get('type') || ''
   const location = searchParams.get('location') || ''
 
-  const [categoryDraft, setCategoryDraft] = useState(category)
-  const [typeDraft, setTypeDraft] = useState(type)
-  const [locationDraft, setLocationDraft] = useState(location)
-
   usePageMeta({
-    title: 'Properties',
+    title: 'Properties in Kigali | Houses, Apartments & Land',
     description:
-      'Search every live Tura Homes listing across Kigali. Filter verified houses, apartments, villas, commercial spaces and land by category, type and neighbourhood.',
+      'Browse verified Tura Homes listings across Kigali, including houses, apartments, villas, commercial spaces and land.',
     path: '/properties',
   })
 
-  useEffect(() => {
-    setCategoryDraft(category)
-    setTypeDraft(type)
-    setLocationDraft(location)
-  }, [category, type, location])
-
-  const updateParam = (key, value) => {
-    const next = new URLSearchParams(searchParams)
-    if (value) next.set(key, value)
-    else next.delete(key)
+  const applyFilters = ({ category: nextCategory, type: nextType, location: nextLocation }) => {
+    const next = new URLSearchParams()
+    if (nextCategory) next.set('category', nextCategory)
+    if (nextType) next.set('type', nextType)
+    if (nextLocation) next.set('location', nextLocation)
     setSearchParams(next, { replace: false })
   }
 
@@ -63,54 +53,12 @@ export default function Properties() {
             </p>
           </Reveal>
 
-          {/* Live filter bar stays in sync with the hero filter hub. */}
+          {/* Live filter bar reuses the Home page's search component. */}
           <Reveal delay={0.15} className="relative z-50 mt-9">
-            <div className="grid gap-4 rounded-[26px] border border-mist-200 bg-white p-5 card-shadow sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1.3fr_auto]">
-              <CustomSelect
-                value={categoryDraft}
-                options={PROPERTY_CATEGORIES}
-                onChange={(value) => {
-                  setCategoryDraft(value)
-                  updateParam('category', value)
-                }}
-                placeholder="Buy, Rent, Sell, Invest"
-              />
-              <CustomSelect
-                value={typeDraft}
-                options={PROPERTY_TYPES}
-                onChange={(value) => {
-                  setTypeDraft(value)
-                  updateParam('type', value)
-                }}
-                placeholder="Apartment, House, Villa, Commercial, Land"
-              />
-              <div className="min-w-0">
-                <input
-                  id="props-location"
-                  type="text"
-                  value={locationDraft}
-                  onChange={(event) => setLocationDraft(event.target.value)}
-                  onKeyDown={(event) => {
-                    if (event.key === 'Enter') updateParam('location', locationDraft)
-                  }}
-                  onBlur={() => updateParam('location', locationDraft)}
-                  placeholder="e.g. Kacyiru, Gisozi"
-                  className="h-12 w-full rounded-xl border border-mist-200 bg-white px-4 text-[14.5px] font-medium text-navy-900 placeholder:font-medium placeholder:text-body-light transition-colors hover:border-navy-100 focus:border-navy-700 focus:outline-none break-words tap-target"
-                />
-              </div>
-              <button
-                type="button"
-                onClick={() => {
-                  setCategoryDraft('')
-                  setTypeDraft('')
-                  setLocationDraft('')
-                  setSearchParams({})
-                }}
-                className="h-12 w-full rounded-full border-2 border-navy-900 px-6 text-[14px] font-semibold text-navy-900 transition-colors hover:bg-navy-900 hover:text-white lg:w-auto tap-target"
-              >
-                Reset
-              </button>
-            </div>
+            <FilterHub
+              initial={{ category, type, location }}
+              onSubmit={applyFilters}
+            />
           </Reveal>
         </div>
       </section>

@@ -36,8 +36,9 @@ export default function Home() {
   const { properties, loading } = useProperties()
 
   usePageMeta({
+    title: 'Tura Homes Real Estate | Kigali Property',
     description:
-      'Find your perfect home in Kigali. Browse verified houses, apartments, villas and land to buy, rent or invest in across Nyarutarama, Kacyiru and 15 Kigali neighbourhoods.',
+      'Find verified houses, apartments, villas and land to buy, rent or invest in across Kigali with Tura Homes.',
     path: '/',
   })
 

@@ -82,7 +82,7 @@ export default function Terms() {
   usePageMeta({
     title: 'Terms of Service',
     description:
-      'The terms that apply when you use the Tura Homes Real Estate website, enquire about a listing, or instruct us to handle a property transaction in Kigali.',
+      'Review the terms for using the Tura Homes website, enquiring about listings and working with our Kigali property team.',
     path: '/terms',
   })
 

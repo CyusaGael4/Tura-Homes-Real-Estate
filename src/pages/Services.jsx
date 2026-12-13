@@ -36,9 +36,9 @@ const process = [
 
 export default function Services() {
   usePageMeta({
-    title: 'Our Services',
+    title: 'Real Estate Services in Kigali',
     description:
-      'Tura Homes services for Kigali property owners and investors: property management, investment advisory and legal consultation, from tenant sourcing to notarised transfer.',
+      'Explore Tura Homes property management, investment advisory and legal coordination services for owners, buyers and investors in Kigali.',
     path: '/services',
   })
 
